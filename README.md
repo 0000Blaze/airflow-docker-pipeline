@@ -23,19 +23,20 @@ A minimal, production-style Airflow pipeline you can run locally with Docker.
 ---
 
 ## Repo structure
+
+```
 .
 ├── dags/
-│ └── demo_csv_to_postgres.py
+│   └── demo_csv_to_postgres.py
 ├── data/
-│ ├── input/
-│ │ └── sample_orders.csv
-│ └── staging/
+│   ├── input/
+│   │   └── sample_orders.csv
+│   └── staging/
 ├── requirements/
-│ └── requirements.txt
+│   └── requirements.txt
 ├── docker-compose.yaml
 └── .env
-
-
+```
 ---
 
 ## Prerequisites
